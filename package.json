@@ -1,0 +1,17 @@
+{
+  "name": "from-the-other-side",
+  "version": "1.0.0",
+  "description": "A platform for sharing ghostly encounters",
+  "license": "ISC",
+  "author": "Ibrahim",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mime-types": "^3.0.2",
+    "sanitize-html": "^2.17.1"
+  }
+}
